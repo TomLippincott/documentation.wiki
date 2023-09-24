@@ -42,6 +42,6 @@ This way, you can refer to the experimental project location and corpora locatio
 
 ## Developing and running experiments
 
-When you SSH from your computer to Rockfish, you are initially on a *login node*: these are *not meant for running substantial tasks!*
+When you SSH from your computer to Rockfish, you are initially on a **login node**: these are *not meant for running substantial tasks!*
 
 ## Useful configurations
