@@ -1,0 +1,1 @@
+The central JHU computational grid, currently named "rockfish", is administered by [ARCH](https://www.arch.jhu.edu/), where you can also find copious official documentation.  This page serves as a brief introduction for researchers at the CDH.
