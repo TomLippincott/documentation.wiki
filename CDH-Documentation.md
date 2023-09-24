@@ -40,8 +40,20 @@ ln -sf /scratch4/tlippin1/data corpora
 
 This way, you can refer to the experimental project location and corpora location as meaningfully-named subdirectories of your home directory.
 
-## Developing and running experiments
+## Running compute-intensive commands
 
-When you SSH from your computer to Rockfish, you are initially on a **login node**: these are *not meant for running substantial tasks!*
+When you SSH from your computer to Rockfish, you are initially on a **login node**: *these are not meant for running substantial tasks!*  To get a terminal for running experiments, invoke:
+
+```
+interact -t 48:00:00
+```
+
+This will give you a terminal for 48 hours on a **compute node**, which is fundamentally the same as a login node but with resources reserved specifically for you.  The `interact` command is a convenient wrapper around the (much more flexible) [SLURM](https://slurm.schedmd.com/documentation.html) system that Rockfish uses.
 
 ## Useful configurations
+
+### Editing and running experiments
+
+### Setting up SSH aliases
+
+### Configuring password-free login
