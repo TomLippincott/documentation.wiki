@@ -34,10 +34,14 @@ To make this more intuitive, you can run the following when you first log in:
 
 ```
 mkdir /data/tlippin1/JHED
-ln -sf 
+ln -sf /data/tlippin1/JHED projects
+ln -sf /scratch4/tlippin1/data corpora
 ```
 
+This way, you can refer to the experimental project location and corpora location as meaningfully-named subdirectories of your home directory.
 
 ## Developing and running experiments
+
+When you SSH from your computer to Rockfish, you are initially on a *login node*: these are *not meant for running substantial tasks!*
 
 ## Useful configurations
