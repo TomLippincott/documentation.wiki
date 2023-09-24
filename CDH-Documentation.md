@@ -14,9 +14,30 @@ You connect to Rockfish from another computer's terminal using SSH (already inst
 ssh JHED@login.rockfish.jhu.edu
 ```
 
-## Convenience
+To transfer files to/from Rockfish, the most basic approach is to use SFTP, which is invoked just like SSH and starts a tiny shell where you can run commands like `get` (copy a file from Rockfish to your local system), `put` (the reverse), and many of the standard shell commands (`ls`, `cd`, etc):
 
-## Layout
+```
+sftp JHED@login.rockfish.jhu.edu
+```
 
-Your home directory, where you initially find yourself on logging in, has a quota of 50GB.  This is the fastest part of the file system, and is regularly backed up.
+More convenient approaches to file transfer that build upon sftp will work and should probably be preferred, e.g. `rsync`.
 
+## Directory layout
+
+You can think of the file system as having three distinct areas (note that the paths are not very intuitive):
+
+* /home/JHED/: Your home directory, where you initially find yourself on logging in, has a quota of 50GB.  This is the fastest part of the file system, and is regularly backed up.  You have full permissions throughout.
+* /scratch4/tlippin1/data/: All major data sets are stored here, and you do *not* have write-permission, to prevent accidental corruption.
+* /data/tlippin1/JHED/: For developing and running experiments, the quota is roughly 2tb per account, and it is not backed up.
+
+To make this more intuitive, you can run the following when you first log in:
+
+```
+mkdir /data/tlippin1/JHED
+ln -sf 
+```
+
+
+## Developing and running experiments
+
+## Useful configurations
