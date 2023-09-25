@@ -52,8 +52,43 @@ This will give you a terminal for 48 hours on a **compute node**, which is funda
 
 ## Useful configurations
 
-### Editing and running experiments
-
 ### Setting up SSH aliases
 
+Rather than the SSH command:
+
+```
+ssh JHED@login.rockfish.jhu.edu
+```
+
+It is more convenient to be able to just type:
+
+```
+ssh rockfish
+```
+
+To make this possible, on your laptop (or whatever computer you connect from) edit the file `~/.ssh/config` (the tilde means "home directory") and add:
+
+```
+Host rockfish
+    HostName login.rockfish.jhu.edu
+    User JHED
+```
+
+This simply says, "when I use the name 'rockfish', it is shorthand for this combination of connection information".
+
 ### Configuring password-free login
+
+*If you already have SSH keys on your personal computer, you can skip to copying the public key to rockfish: running the command below and accepting defaults may overwrite your existing keys!*
+
+Typing in a password every time you connect is annoying, and not very secure.  Instead, on your laptop (or whatever computer you connect from) you can run the command:
+
+```
+ssh-keygen
+```
+
+It should be fine to accept the default file names, and use a blank password (just hit "enter").  This will create the files `~/.ssh/id_rsa` and `~/.ssh/id_rsa.pub`.
+
+
+### Editing and running experiments
+
+Since the use of SLURM and the distinction between login and compute nodes makes things a bit more complicated, here is a recipe for setting up development in a way you can leave and return to without starting from scratch.
